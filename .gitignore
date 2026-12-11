@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.db3*
+*.mcap
+*.bag
+*.log
+.agents/
+.build/
